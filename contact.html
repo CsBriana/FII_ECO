@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Pasiune pentru Franța</title>
+    <link rel="stylesheet" href="mystyle.css">
+    <script defer src="script.js"></script>
+</head>
+<body >
+    <div class="lang-switch" style="position:fixed;top:10px;right:10px;z-index:999;display:flex;gap:8px;">
+        <button id="lang-ro" aria-label="Română" style="background:#2ecc40;color:#fff;border:none;padding:8px 16px;border-radius:20px;box-shadow:0 2px 8px #0002;cursor:pointer;font-weight:bold;transition:background 0.2s;">RO</button>
+        <button id="lang-en" aria-label="English" style="background:#0074d9;color:#fff;border:none;padding:8px 16px;border-radius:20px;box-shadow:0 2px 8px #0002;cursor:pointer;font-weight:bold;transition:background 0.2s;">EN</button>
+    </div>
+
+<header>
+    <div class="header-overlay">
+        <h1 data-i18n="contact.title">Contactează-ne</h1>
+    </div>
+    <img src="sfarsit.jpg" alt="Contact - Pasiune pentru Franța" class="header-image">
+</header>
+
+
+<section class="contact fade-in">
+    <h2 data-i18n="contact.form.title">Ne-ar plăcea să auzim părerea ta!</h2>
+    <p data-i18n="contact.form.text">Ai întrebări sau sugestii? Completează formularul de mai jos sau contactează-ne folosind datele de contact din secțiunea finală.</p>
+
+    <form action="#" method="POST" class="contact-form">
+        <label for="name" data-i18n="contact.form.name">Numele tău:</label>
+        <input type="text" id="name" name="name" required placeholder="Numele tău" data-i18n="contact.form.name.placeholder">
+
+        <label for="email" data-i18n="contact.form.email">Adresa ta de email:</label>
+        <input type="email" id="email" name="email" required placeholder="Adresa ta de email" data-i18n="contact.form.email.placeholder">
+
+        <label for="message" data-i18n="contact.form.message">Mesajul tău:</label>
+        <textarea id="message" name="message" rows="4" required placeholder="Mesajul tău" data-i18n="contact.form.message.placeholder"></textarea>
+
+        <button type="submit" class="submit-btn" data-i18n="contact.form.submit">Trimite Mesajul</button>
+    </form>
+</section>
+
+
+<section class="info-contact fade-in">
+    <h2 data-i18n="contact.info.title">Informații de Contact</h2>
+    <p data-i18n="contact.info.text">Poți să ne contactezi prin oricare dintre următoarele metode:</p>
+
+    <ul class="contact-list">
+        <li><strong data-i18n="contact.info.email">Email:</strong> pasiune.franta@gmail.com</li>
+        <li><strong data-i18n="contact.info.phone">Telefon:</strong> +40 123 456 789</li>
+        <li><strong data-i18n="contact.info.instagram">Instagram:</strong> <a href="https://www.instagram.com/pasiunefranta" target="_blank">pasiunefranta</a></li>
+        <li><strong data-i18n="contact.info.facebook">Facebook:</strong> <a href="https://www.facebook.com/pasiunefranta" target="_blank">Pasiune pentru Franța</a></li>
+    </ul>
+</section>
+
+<footer>
+    <p data-i18n="contact.footer">&copy; 2025 Pasiune pentru Franța. Toate drepturile rezervate.</p>
+</footer>
+
+</body>
+</html>

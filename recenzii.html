@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recenzii și Recomandări despre Franța</title>
+    <link rel="stylesheet" href="mystyle.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <div class="lang-switch" style="position:fixed;top:10px;right:10px;z-index:999;display:flex;gap:8px;">
+        <button id="lang-ro" aria-label="Română" style="background:#2ecc40;color:#fff;border:none;padding:8px 16px;border-radius:20px;box-shadow:0 2px 8px #0002;cursor:pointer;font-weight:bold;transition:background 0.2s;">RO</button>
+        <button id="lang-en" aria-label="English" style="background:#0074d9;color:#fff;border:none;padding:8px 16px;border-radius:20px;box-shadow:0 2px 8px #0002;cursor:pointer;font-weight:bold;transition:background 0.2s;">EN</button>
+    </div>
+
+<header>
+    <div class="header-overlay">
+        <h1 data-i18n="recenzii.title">Recenzii și Recomandări</h1>
+    </div>
+    <img src="recenzii.jpg" alt="Recenzii și recomandări Franța" class="header-image">
+</header>
+
+<section class="recenzii fade-in">
+    <h2 data-i18n="recenzii.section.title">Ce spun turiștii despre Franța?</h2>
+    <p data-i18n="recenzii.section.text">Franța este o destinație uimitoare pentru orice tip de călătorie. Iată câteva recenzii din partea vizitatorilor care au explorat această țară fascinantă.</p>
+    
+    <div class="recenzii-container">
+        <div class="recenzie">
+            <h3 data-i18n="recenzii.maria.name">Maria, România</h3>
+            <p data-i18n="recenzii.maria.text">"Am vizitat Parisul vara trecută și a fost o experiență incredibilă! Turnul Eiffel a fost cu adevărat uimitor și muzeele din Paris, cum ar fi Luvrul, sunt de neratat."</p>
+        </div>
+
+        <div class="recenzie">
+            <h3 data-i18n="recenzii.john.name">John, Statele Unite</h3>
+            <p data-i18n="recenzii.john.text">"Călătoria pe Coasta de Azur a fost un vis împlinit! Plajele sunt superbe și orașele precum Nisa și Saint-Tropez sunt foarte pitorești. Recomand cu drag!"</p>
+        </div>
+
+        <div class="recenzie">
+            <h3 data-i18n="recenzii.anne.name">Anne, Germania</h3>
+            <p data-i18n="recenzii.anne.text">"Provence este locul ideal pentru o vacanță relaxantă. Peisajele sunt superbe și vinurile locale sunt absolut delicioase! O destinație perfectă pentru iubitorii de natură."</p>
+        </div>
+    </div>
+</section>
+
+
+<section class="recomandari fade-in">
+    <h2 data-i18n="recenzii.recom.title">Recomandări de vizitat în Franța</h2>
+    <p data-i18n="recenzii.recom.text">Franța oferă o mulțime de locuri de vizitat și activități de făcut. Iată câteva recomandări pentru a face vacanța ta și mai interesantă!</p>
+    
+    <div class="recomandari-container">
+        <div class="recomandare">
+            <h3 data-i18n="recenzii.recom.luvru.title">🎨 Vizitează Luvrul</h3>
+            <p data-i18n="recenzii.recom.luvru.text">Un loc ce trebuie vizitat pentru iubitorii de artă, Luvrul găzduiește opere celebre, cum ar fi Mona Lisa și Venus din Milo.</p>
+        </div>
+
+        <div class="recomandare">
+            <h3 data-i18n="recenzii.recom.bordeaux.title">🍷 Degustare de vin în Bordeaux</h3>
+            <p data-i18n="recenzii.recom.bordeaux.text">Bordeaux este renumit pentru vinurile sale de excepție. O tură de degustare în această regiune va fi cu siguranță o experiență memorabilă.</p>
+        </div>
+
+        <div class="recomandare">
+            <h3 data-i18n="recenzii.recom.coasta.title">🏖️ Relaxează-te pe Coasta de Azur</h3>
+            <p data-i18n="recenzii.recom.coasta.text">Plajele din sudul Franței sunt perfecte pentru o vacanță relaxantă. Poți vizita orașele de pe coastă, cum ar fi Nisa și Cannes.</p>
+        </div>
+
+        <div class="recomandare">
+            <h3 data-i18n="recenzii.recom.montblanc.title">⛰️ Muntele Mont Blanc</h3>
+            <p data-i18n="recenzii.recom.montblanc.text">Dacă îți plac drumețiile și peisajele montane, Muntele Mont Blanc din Alpii Francezi este o destinație superbă.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p data-i18n="contact.footer">&copy; 2025 Pasiune pentru Franța. Toate drepturile rezervate.</p>
+</footer>
+
+</body>
+</html>
